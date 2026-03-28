@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0; 
+}
+.header{
+     background-color: oklab(37.313% 0.13084 0.07145 / 0.816);
+     color:bisque;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display:block;
+
+}
+.About{
+    
+    color:brown;
+}
+nav{
+    background-color:rgb(235, 226, 210);
+    color:brown;
+    border-color: wheat;
+    border-width: 8px;
+    border-style: solid;
+    display:flex;
+    width: 500px;
+    height: 180px;
+    padding: 0.9%;
+    margin: 0.9%;
+    justify-content: center;
+}
+.ul,li{
+    font-size: x-large;
+}
+.container,img{
+    direction:rtl;
+    display: inline-block;
+}
+.Performance{
+    color:brown;
+}
+.container{
+    display:flex;
+    padding: 0.9%;
+    margin: 0.9%;
+}
+.event{
+    background-color: brown;
+    color:rgb(235, 226, 210); 
+
+}
